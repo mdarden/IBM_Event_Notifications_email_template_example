@@ -1,0 +1,55 @@
+{
+  "data": {
+  },
+"customer": {
+    "first_name": "Dana"
+  },
+  "order": {
+    "number": "NG-48219",
+    "placed_at": "August 26, 2026",
+    "eta": "September 2",
+    "items": [
+      {
+        "name": "Harbormaster Canvas Tote",
+        "quantity": 1,
+        "line_total": "$68.00",
+        "image_url": "https://loremflickr.com/320/240/tote"
+      },
+      {
+        "name": "Cedar Boot Trees, Pair",
+        "quantity": 2,
+        "line_total": "$44.00",
+        "image_url": "https://loremflickr.com/320/240/boots"
+      },
+      {
+        "name": "Waxed Cotton Field Cap",
+        "quantity": 1,
+        "line_total": "$39.00",
+        "image_url": "https://loremflickr.com/320/240/hat"
+      }
+    ],
+    "subtotal": "$151.00",
+    "shipping": "$8.50",
+    "tax": "$14.72",
+    "total": "$174.22",
+    "tracking_url": "https://northgate.example.com/orders/NG-48219/track",
+    "shipping_address": "Dana Okonkwo\n1420 Pike Street, Apt 6B\nSeattle, WA 98101",
+    "card_brand": "Visa",
+    "card_last4": "4242"
+  },
+  "preferences_url": "https://northgate.example.com/preferences?t=abc123",
+  "view_in_browser_url": "https://northgate.example.com/e/NG-48219",
+  "datacontenttype": "application/json",
+  "en_source_id": "0de6c4ef-8670-44de-bf91-5ba1974a0cbe:api",
+  "ibmendefaultlong": "IBM Cloud Kubernetes Service is affected by a containerd security vulnerability (CVE-2024-40635). See https://cloud.ibm.com/status/security for details.",
+  "ibmendefaultshort": "Security Bulletin — CVE-2024-40635",
+  "ibmenseverity": "HIGH",
+  "ibmensourceid": "0de6c4ef-8670-44de-bf91-5ba1974a0cbe:api",
+  "id": "c3ac11a2-ed63-49ad-91a1-67a85f614f85",
+  "notification_id": "1e263a0b-8d2d-4457-b562-840c64a13e65",
+  "severity": "HIGH",
+  "source": "mikes-event-generator/security",
+  "specversion": "1.0",
+  "time": "2026-08-29T04:54:18.000Z",
+  "type": "com.ibm.mikes-event-generator.security.bulletin"
+}
