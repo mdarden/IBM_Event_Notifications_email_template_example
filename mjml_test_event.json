@@ -1,0 +1,49 @@
+{
+  "datacontenttype": "application/json",
+  "id": "test_notification_id_1234567",
+  "type": "com.ibm.test_event_generator.test:test",
+  "source": "test_event_generator",
+  "specversion": "1.0",
+  "ibmensourceid": "[paste your custom API source ID here]",
+  "ibmendefaultlong": "Message that shows if template missing",
+  "ibmendefaultshort": "Subject that shows if template missing",
+  "data": {},
+  "customer": {
+    "first_name": "Dana"
+  },
+  "order": {
+    "number": "NG-48219",
+    "placed_at": "August 26, 2026",
+    "eta": "September 2",
+    "items": [
+      {
+        "name": "Harbormaster Canvas Tote",
+        "quantity": 1,
+        "line_total": "$68.00",
+        "image_url": "https://loremflickr.com/320/240/tote"
+      },
+      {
+        "name": "Cedar Boot Trees, Pair",
+        "quantity": 2,
+        "line_total": "$44.00",
+        "image_url": "https://loremflickr.com/320/240/boots"
+      },
+      {
+        "name": "Waxed Cotton Field Cap",
+        "quantity": 1,
+        "line_total": "$39.00",
+        "image_url": "https://loremflickr.com/320/240/hat"
+      }
+    ],
+    "subtotal": "$151.00",
+    "shipping": "$8.50",
+    "tax": "$14.72",
+    "total": "$174.22",
+    "tracking_url": "https://northgate.example.com/orders/NG-48219/track",
+    "shipping_address": "Dana Okonkwo\n1420 Pike Street, Apt 6B\nSeattle, WA 98101",
+    "card_brand": "Visa",
+    "card_last4": "4242"
+  },
+  "preferences_url": "https://northgate.example.com/preferences?t=abc123",
+  "view_in_browser_url": "https://northgate.example.com/e/NG-48219"
+}
