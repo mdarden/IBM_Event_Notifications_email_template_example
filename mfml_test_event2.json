@@ -41,15 +41,13 @@
   "view_in_browser_url": "https://northgate.example.com/e/NG-48219",
   "datacontenttype": "application/json",
   "en_source_id": "[]",
-  "ibmendefaultlong": "IBM Cloud Kubernetes Service is affected by a containerd security vulnerability (CVE-2024-40635). See https://cloud.ibm.com/status/security for details.",
-  "ibmendefaultshort": "Security Bulletin — CVE-2024-40635",
-  "ibmenseverity": "HIGH",
-  "ibmensourceid": "[]",
+  "ibmendefaultlong": "message the shows if template missing; required",
+  "ibmendefaultshort": "Subject the shows if template missing; required",
+  "ibmensourceid": "[ID for target custom API source inside Event Notifications]",
   "id": "c3ac11a2-ed63-49ad-91a1-67a85f614f85",
   "notification_id": "1e263a0b-8d2d-4457-b562-840c64a13e65",
-  "severity": "HIGH",
-  "source": "mikes-event-generator/security",
+  "source": "test_event_generator",
   "specversion": "1.0",
   "time": "2026-08-29T04:54:18.000Z",
-  "type": "com.ibm.mikes-event-generator.security.bulletin"
+  "type": "com.ibm.test_event_generator.test"
 }
