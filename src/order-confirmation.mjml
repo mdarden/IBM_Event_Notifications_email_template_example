@@ -1,0 +1,76 @@
+<mjml lang="en" dir="ltr">
+  <mj-include path="./partials/head.mjml" />
+
+  <mj-body background-color="#f4f5f7" css-class="dm-bg" width="600px">
+
+    <mj-include path="./partials/header.mjml" />
+
+    <mj-section css-class="dm-bg" padding="8px 24px 0 24px">
+      <mj-column>
+        <mj-text mj-class="h1" css-class="dm-text" padding="0 0 8px 0">
+          Thanks, {{ customer.first_name }} — your order is confirmed.
+        </mj-text>
+        <mj-text mj-class="muted" css-class="dm-muted" padding="0 0 24px 0">
+          Order {{ order.number }} &middot; Placed {{ order.placed_at }} &middot; Arriving {{ order.eta }}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="dm-bg" padding="0 24px">
+      <mj-column>
+        <mj-table css-class="lineitem dm-text" padding="0" font-size="16px" color="#1f2937">
+          {{#each order.items as |item|}}
+          <tr>
+            <td width="64">
+              <img src="{{ item.image_url }}" alt="" width="56" height="56"
+                   style="display:block;border-radius:4px;" />
+            </td>
+            <td>
+              {{ item.name }}<br />
+              <span class="qty">Qty {{ item.quantity }}</span>
+            </td>
+            <td align="right" width="90">{{ item.line_total }}</td>
+          </tr>
+          {{/each}}
+        </mj-table>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="dm-bg" padding="16px 24px 0 24px">
+      <mj-column>
+        <mj-table css-class="totals dm-text" padding="0" font-size="16px" color="#1f2937" width="100%">
+          <tr><td align="right">Subtotal</td><td align="right" width="100">{{ order.subtotal }}</td></tr>
+          <tr><td align="right">Shipping</td><td align="right" width="100">{{ order.shipping }}</td></tr>
+          <tr><td align="right">Tax</td><td align="right" width="100">{{ order.tax }}</td></tr>
+          <tr><td align="right" class="grand">Total</td><td align="right" width="100" class="grand">{{ order.total }}</td></tr>
+        </mj-table>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="dm-bg" padding="28px 24px">
+      <mj-column>
+        <mj-button href="{{ order.tracking_url }}" align="left">
+          Track your order
+        </mj-button>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="dm-bg" padding="0 24px 8px 24px">
+      <mj-column width="50%" padding="0 12px 0 0">
+        <mj-text css-class="dm-text" font-weight="600" padding="0 0 4px 0">Shipping to</mj-text>
+        <mj-text mj-class="muted" css-class="dm-muted" padding="0">
+          {{newlineToBr order.shipping_address}}
+        </mj-text>
+      </mj-column>
+      <mj-column width="50%" padding="0 0 0 12px">
+        <mj-text css-class="dm-text" font-weight="600" padding="0 0 4px 0">Payment</mj-text>
+        <mj-text mj-class="muted" css-class="dm-muted" padding="0">
+          {{ order.card_brand }} ending {{ order.card_last4 }}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-include path="./partials/footer.mjml" />
+
+  </mj-body>
+</mjml>

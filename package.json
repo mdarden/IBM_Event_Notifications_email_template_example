@@ -1,0 +1,20 @@
+{
+  "name": "northgate-email",
+  "version": "1.0.0",
+  "scripts": {
+    "watch": "mkdir -p build && mjml -w src/order-confirmation.mjml -o build/order-confirmation.html --config.allowIncludes true",
+    "build": "mkdir -p build && mjml src/*.mjml -o build/ --config.allowIncludes true --config.validationLevel strict",
+    "verify": "grep -q 'Northgate Supply Co' build/order-confirmation.html && grep -q 'preferences_url' build/order-confirmation.html",
+    "preview": "node render.js build/order-confirmation.html sample-data.json build/preview.html",
+    "build:min": "mkdir -p dist && mjml src/*.mjml -o dist/ --config.allowIncludes true --config.minify true"
+  },
+  "dependencies": {
+    "handlebars": "^4.7.9",
+    "mjml": "^5.4.0"
+  },
+  "description": "",
+  "main": "render.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,9 @@
+<mj-section css-class="dm-bg" padding="24px 24px 8px 24px">
+  <mj-column>
+    <mj-image src="https://loremflickr.com/320/240"
+              alt="Northgate Supply Co."
+              width="150px"
+              align="left"
+              padding="0px" />
+  </mj-column>
+</mj-section>

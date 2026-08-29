@@ -1,0 +1,16 @@
+<mj-section css-class="dm-bg" padding="8px 24px 32px 24px">
+  <mj-column>
+    <mj-divider padding="0 0 20px 0" />
+    <mj-text mj-class="muted" css-class="dm-muted" padding="0 0 8px 0">
+      Northgate Supply Co., 118 Harbor Road, Suite 400, Seattle, WA 98101
+    </mj-text>
+    <mj-text mj-class="muted" css-class="dm-muted" padding="0 0 8px 0">
+      You're receiving this because you placed an order with us. Order confirmations
+      are transactional and can't be unsubscribed, but you can
+      <a href="{{ preferences_url }}">manage marketing email preferences</a>.
+    </mj-text>
+    <mj-text mj-class="muted" css-class="dm-muted" padding="0">
+      <a href="{{ view_in_browser_url }}">View in browser</a>
+    </mj-text>
+  </mj-column>
+</mj-section>

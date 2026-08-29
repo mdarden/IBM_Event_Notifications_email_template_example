@@ -1,0 +1,38 @@
+<mj-head>
+  <mj-title>Your Northgate order is confirmed</mj-title>
+  <mj-preview>Order {{ order.number }} is confirmed — arriving {{ order.eta }}.</mj-preview>
+
+  <mj-breakpoint width="480px" />
+
+  <mj-font name="Inter" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700" />
+
+  <mj-attributes>
+    <mj-all font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" />
+    <mj-text font-size="16px" line-height="24px" color="#1f2937" />
+    <mj-section background-color="#ffffff" padding="0px" />
+    <mj-column padding="0px" />
+    <mj-button background-color="#0f4c5c" color="#ffffff" font-size="16px" font-weight="600"
+               inner-padding="14px 28px" border-radius="6px" />
+    <mj-divider border-color="#e5e7eb" border-width="1px" padding="0px" />
+    <mj-class name="muted" color="#6b7280" font-size="14px" line-height="20px" />
+    <mj-class name="h1" font-size="26px" line-height="32px" font-weight="700" />
+    <mj-class name="gutter" padding="24px 24px" />
+  </mj-attributes>
+
+  <mj-style>
+    a { color: #0f4c5c; }
+    .lineitem td { padding: 12px 0; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+    .lineitem .qty { color: #6b7280; font-size: 14px; }
+    .totals td { padding: 6px 0; }
+    .totals .grand { font-weight: 700; font-size: 18px; border-top: 2px solid #1f2937; padding-top: 12px; }
+  </mj-style>
+
+  <mj-style>
+    @media (prefers-color-scheme: dark) {
+      .dm-bg { background-color: #1a1a1a !important; }
+      .dm-text, .dm-text * { color: #e8e8e8 !important; }
+      .dm-muted, .dm-muted * { color: #a3a3a3 !important; }
+      .lineitem td { border-bottom-color: #3a3a3a !important; }
+    }
+  </mj-style>
+</mj-head>
