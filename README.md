@@ -91,30 +91,29 @@ You can see if values were substituted into template properly by running `npm ru
 
 You can do this using IBM Cloud Event Notifications.  If you have not yet set up Event Notifications as an SMTP provider for your domain, you can create a new custom domain destination in sandbox mode to deliver you test emails.  You can then send test emails to Event Notifications either from your own application or using the Event Notifications test event generator app.  More on this below.
 
-###Configure Event Notifications Email in Sandbox Mode
+### Configure Event Notifications Email in Sandbox Mode
  
 1. Log in to your IBM Cloud account.
 2. If you don't have an instance of Event Notifications, create one.
 3. Select `Destinations` from the left nav, and create a new custom-domain email destination. As you create the destination, select `Sandbox environment (recommended for testing)`.
  Learn more about setting up Event Notifications destinations in sandbox mode [here](https://cloud.ibm.com/docs/event-notifications?topic=event-notifications-en-destinations-custom-email). 
  
-###Add Your Template to Event Notifications
+### Add Your Template to Event Notifications
 
 1. Select the `Templates` item from the Event Notifications left nav.
 2. Create a new user-defined template.
 3. Copy the contents of `build/order-confirmation.html`, paste it into a new user-defined template, and save.
 
-</style>
-<blockquote>
+<hr><hr>
 <p><span style="font-size: 10
 pt;">ℹ️ By default, all Event Notifications templates are required to have an unsubscribe link, so if you encounter this error:  `Placeholder for inserting the unsubscription URL is missing. Use {{ibmen_unsubscription}} as the placeholder.`
 
  simply add `{{ibmen_unsubscription}}` anywhere in your template.</p>
-</blockquote>
+<hr><hr>
 
 After the template is stored in Event Notifcations, you can select it when setting up a subscription to any custom-domain email destination. See [Event Notifications email docs](https://cloud.ibm.com/docs/event-notifications?topic=event-notifications-en-destinations-email) for more information.
 
-###Set Up an Event Notifications Source for the Test Event Generator
+### Set Up an Event Notifications Source for the Test Event Generator
 The test event generator will appear to Event Notifications as a custom API source.
 
 1. Select `Sources` from the Event Notifications left nav.
@@ -124,7 +123,7 @@ The test event generator will appear to Event Notifications as a custom API sour
 
 Your new source will appear in the Sources table.  Expand the row containing your new source.  You will see a source ID, which you will need to configure the test event generator along with the above URL.
 
-###Add a Test Subscription
+### Add a Test Subscription
 Subscriptions reside with Event Notifications topics, so we will create a topic to connect your API source to your sandbox destination through a test subscription.
 
 6. Select `Topics` from the left nav.
@@ -137,7 +136,7 @@ Subscriptions reside with Event Notifications topics, so we will create a topic 
 13. Click `Create subscription`.  The subscription will be saved, and invitation emails will be sent to all test recipients.  
 14. Recipients will need to open the emails and click `Confirm Subscription` to begin recieving test emails.
 
-###Generate Test Events
+### Generate Test Events
 
 For this example, we will use a custom application to generate Event Notifications test events.
 
