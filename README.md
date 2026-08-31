@@ -2,9 +2,9 @@
 
 
 
-<hr><hr>
+---
 This repo is the code to accompany my blog post [Testing an Email Template in IBM Cloud Event Notifications](https://community.ibm.com/community/user/blogs/mike-darden/2026/08/31/testing-an-email-template-in-ibm-cloud-event-notif).  The post is duplicated below along with a large "Build Details and Notes" section with more in-depth discussion of the template and lessons learned in creating this example.  The focus here is using [IBM Cloud Event Notications](https://cloud.ibm.com/catalog/services/event-notifications) to send templated transaction email.
-<hr><hr>
+---
 
 My [Producing Email Templates](https://community.ibm.com/community/user/blogs/mike-darden/2026/08/28/producing-email-templates-what-actually-works) post asserted that MJML is the safest default for producing email templates. This post shows how to build an MJML template and test it by sending to your seed list through IBM Cloud Event Notifications.   It includes an examination of how json data from Event Notifications events is substituted into the template, and step-by-step instructions for setting up test routes.  In addition, a test generator is offered up for producing test events on demand.
 
@@ -607,7 +607,8 @@ const Handlebars = require('handlebars');
 // The input is escaped first so the data itself still can't inject HTML.
 Handlebars.registerHelper('newlineToBr', (value) => {
   const escaped = Handlebars.Utils.escapeExpression(String(value == null ? '' : value));
-  return new Handlebars.SafeString(escaped.replace(/?
+  return new Handlebars.SafeString(escaped.replace(/
+?
 /g, '<br />'));
 });
 
